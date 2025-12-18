@@ -1,0 +1,90 @@
+/* 1. Global Reset and Background */
+body {
+    margin: 0;
+    padding: 0;
+    /* Custom Background Color (Dark Charcoal to make light text readable) */
+    background-color: #1a1a1a;
+    /* Constraint: Specify Font Family */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* 2. Positioning Divs */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.intro-block {
+    /* Div 1 styling */
+    background-color: #2d2d2d;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 5px solid #ffcccb; /* Light Red Border */
+}
+
+.stats-block {
+    /* Div 2 styling */
+    background-color: #2d2d2d;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 5px solid #90ee90; /* Light Green Border */
+}
+
+.media-block {
+    /* Div 3 styling */
+    background-color: #2d2d2d;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #e0b0ff; /* Light Purple Border */
+    text-align: center;
+}
+
+/* 3. Text Color Definitions */
+
+/* Constraint: Light Red */
+h1, h2 {
+    color: #ffcccb; 
+    text-transform: uppercase;
+}
+
+/* Constraint: Light Purple */
+.highlight-text {
+    color: #e0b0ff;
+    font-weight: bold;
+}
+
+/* Constraint: Light Green */
+a {
+    color: #90ee90;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+/* Constraint: White */
+p, li {
+    color: #ffffff;
+}
+
+/* Image styling */
+img.profile-pic {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #e0b0ff;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Tableau Responsive Wrapper */
+.tableauPlaceholder {
+    width: 100%;
+    margin-top: 20px;
+}
